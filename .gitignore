@@ -1,0 +1,10 @@
+.env
+*.pem
+*.key
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+__pycache__/
+*.pyc
+individual_evidence_log.md

@@ -1,0 +1,6 @@
+Risk ID,Asset/Process,Observed weakness,Likelihood (1-5),Impact (1-5),Risk score,Proposed control,Owner,Evidence reference,Residual risk
+R-001,Network security,SSH was initially allowed from 0.0.0.0/0,4,4,16,"Restrict SSH to trusted IP ranges and review NSG rules regularly",Network Administrator,"E02-07; E02-08; E02-09; E02-10",Low after remediation
+R-002,Storage security,Public access was enabled and HTTPS enforcement was disabled,4,5,20,"Disable public access and enforce HTTPS for all storage accounts",Storage Administrator,"E03-02; E03-03; E03-04; E03-05",Low after remediation
+R-003,Compute monitoring,Simulated VM CPU readings reached 86% and 94%,3,4,12,"Investigate resource utilization, configure alerts and review workloads",Cloud Operations Engineer,"E04-02; E04-03",Medium pending investigation
+R-004,Identity and access management,Subscription-level Owner assignment has broad administrative privileges,3,5,15,"Apply least privilege, restrict Owner assignments and review access periodically",IAM Administrator,"E01-05; E01-07; E04-04",Medium pending access review
+R-005,Backup and recovery,Inventory-only backup does not protect actual blob contents or VM disks,3,5,15,"Implement independent data and VM disk backups with regular restoration tests",Backup Administrator,"E03-08; E03-09; E03-10; E03-11",High until full backup protection is implemented
